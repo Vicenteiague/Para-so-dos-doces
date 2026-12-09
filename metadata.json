@@ -1,0 +1,8 @@
+{
+  "name": "Doces & Salgados da Mi — Modelo de Cardápio Digital",
+  "description": "Clone completo e modelo personalizável de cardápio digital e bio-loja com sacola, agendamento, checkout WhatsApp e editor de modelo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
